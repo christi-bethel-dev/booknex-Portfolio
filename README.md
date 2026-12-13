@@ -4,6 +4,10 @@ BookNex is a modern, responsive wellness and spa appointment booking platform de
 
 The platform provides customers with a smooth booking experience while giving administrators and staff tools to manage appointments, services, customers, and daily operations.
 
+## Live Website
+
+https://booknex-theta.vercel.app/
+
 ## Project Overview
 
 BookNex combines an elegant wellness-inspired interface with practical appointment management functionality. It is designed with a clean layout, responsive navigation, and an easy-to-use booking experience across desktop and mobile devices.
