@@ -42,9 +42,6 @@ BookNex combines an elegant wellness-inspired interface with practical appointme
 
 ### Project Screenshots
 
-
-# Project Screenshots
-
 This section showcases the BookNex booking platform across its customer, administrator and staff interfaces, as well as its responsive layouts on mobile and tablet devices.
 
 ## 1. Customer Interface
