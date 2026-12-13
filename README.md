@@ -40,6 +40,74 @@ BookNex combines an elegant wellness-inspired interface with practical appointme
 - Dedicated staff area.
 - Role-based access for staff and administrators.
 
+### Project Screenshots
+
+
+# Project Screenshots
+
+This section showcases the BookNex booking platform across its customer, administrator and staff interfaces, as well as its responsive layouts on mobile and tablet devices.
+
+## 1. Customer Interface
+
+The Customer Interface allows users to explore services, choose a therapist, select their preferred appointment date and time, and confirm their reservations.
+
+### Login
+![Customer Login](screenshots/Customer/Login.png)
+
+### Services Page
+![Services Page](screenshots/Customer/Services%20Page.png)
+
+### Choosing a Therapist
+![Customer Choosing Therapist](screenshots/Customer/Customer%20Choosing%20Therapist.png)
+
+### Selecting Appointment Date and Time
+![Customer Date and Time Reservation](screenshots/Customer/Customer%20Date%20and%20time%20reservation.png)
+
+### Appointment Confirmation
+![Customer Confirmation](screenshots/Customer/Customer%20Confirmation.png)
+
+---
+
+## 2. Admin Dashboard
+
+The Admin Interface provides administrative tools for managing the platform and overseeing appointments.
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin/Admin%20Dashboard.png)
+
+### Hero Page Administration
+![Hero Page Admin](screenshots/admin/Hero%20Page%20Admin.png)
+
+### Admin Appointments
+![Admin Appointment](screenshots/admin/Admin%20Appointment%20.png)
+
+---
+
+## 3. Staff Interface
+
+The Staff Interface allows staff members to view and manage appointment confirmation requests.
+
+### Staff Waiting for Confirmation
+![Staff Waiting for Confirmation](screenshots/staffs/Staff%20waiting%20for%20confirmation.png)
+
+### Staff Confirmed Appointment
+![Staff Confirmed](screenshots/staffs/Staff%20Confirmed.png)
+
+---
+
+## 4. Responsive Design – Mobile and Tablet
+
+BookNex is designed to provide a responsive experience across different screen sizes and devices.
+
+### iPad Pro 11-inch
+![BookNex on iPad Pro 11](screenshots/mobile-tablet/iPad-PRO-11-booknex-theta.vercel.app.jpg)
+
+### iPhone 14 Pro – View 1
+![BookNex on iPhone 14 Pro View 1](screenshots/mobile-tablet/iPhone-14-PRO-booknex-theta.vercel.app.jpg)
+
+### iPhone 14 Pro – View 2
+![BookNex on iPhone 14 Pro View 2](screenshots/mobile-tablet/iPhone-14-PRO-booknex-theta.vercel.app%20(1).jpg)
+
 ### Email Notifications
 - Booking notification emails.
 - Appointment confirmation emails.
